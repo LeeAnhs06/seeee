@@ -1,0 +1,431 @@
+{
+  "user": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "JohnDoe@gmail.com",
+      "password": "A12345678@",
+      "role": "admin",
+      "subscription": "Free",
+      "status": true
+    },
+    {
+      "id": "4",
+      "name": "Anspider23",
+      "email": "dinhtrongan2512@gmail.com",
+      "password": "A12345678",
+      "status": true,
+      "role": "user",
+      "subscription": "Free"
+    },
+    {
+      "id": "5",
+      "name": "maihuy",
+      "email": "Maihuy2134@gmail.com",
+      "password": "H12345678",
+      "status": true,
+      "role": "user",
+      "subscription": "Premium"
+    },
+    {
+      "id": "6",
+      "name": "LeeAnhs",
+      "email": "leanh123@gmail.com",
+      "password": "123123123",
+      "status": true,
+      "role": "user",
+      "subscription": "Free"
+    },
+    {
+      "id": 26885,
+      "name": "duong",
+      "email": "duong@gmail.com",
+      "password": "123456aA",
+      "status": true,
+      "role": "user",
+      "subscription": "Free"
+    }
+  ],
+  "Music": [
+    {
+      "id": "1",
+      "name": "Sunset Memories",
+      "genreID": 3,
+      "url": "https://example.com/music/sunset-memories.mp3",
+      "img": "https://example.com/img/sunset.jpg",
+      "status": "decline",
+      "artistID": 1,
+      "date": "2024-05-10",
+      "like": 1200,
+      "view": 45000,
+      "description": "ko hay"
+    },
+    {
+      "id": "2",
+      "name": "Night Drive",
+      "genreID": 2,
+      "url": "https://example.com/music/night-drive.mp3",
+      "img": "https://example.com/img/nightdrive.jpg",
+      "status": "approve",
+      "artistID": 2,
+      "date": "2024-02-20",
+      "like": 540,
+      "view": 18000,
+      "description": ""
+    },
+    {
+      "id": "3",
+      "name": "Lost In Forest",
+      "genreID": 1,
+      "url": "https://example.com/music/lost-in-forest.mp3",
+      "img": "https://example.com/img/forest.jpg",
+      "status": "decline",
+      "artistID": 3,
+      "date": "2023-12-01",
+      "like": 130,
+      "view": 2300,
+      "description": "khong hay"
+    }
+  ],
+  "Album": [
+    {
+      "id": "1",
+      "status": "approve",
+      "name": "Blue Horizon",
+      "img": "data:image/jpeg;base64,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",
+      "MusicId": [
+        1,
+        2
+      ],
+      "artistID": 1,
+      "date": "2024-06-01",
+      "tracks": 2,
+      "like": 3400,
+      "view": 90000,
+      "description": ""
+    },
+    {
+      "id": "2",
+      "status": "approve",
+      "name": "City Lights",
+      "img": "https://example.com/img/album-citylights.jpg",
+      "MusicId": [
+        3
+      ],
+      "artistID": 2,
+      "date": "2024-03-15",
+      "tracks": 1,
+      "like": 550,
+      "view": 12000,
+      "description": "no khong hay\n"
+    },
+    {
+      "id": "3",
+      "status": "decline",
+      "name": "Silent Universe",
+      "img": "https://example.com/img/album-silentuniverse.jpg",
+      "MusicId": [],
+      "artistID": 1,
+      "date": "2023-11-10",
+      "tracks": 0,
+      "like": 110,
+      "view": 1500,
+      "description": "Không phù Hợp"
+    },
+    {
+      "id": "4",
+      "status": "decline",
+      "name": "City Lights2",
+      "img": "https://example.com/img/album-citylights.jpg",
+      "MusicId": [
+        3
+      ],
+      "artistID": 2,
+      "date": "2024-03-15",
+      "tracks": 1,
+      "like": 550,
+      "view": 12000,
+      "description": "ko hay"
+    }
+  ],
+  "artist": [
+    {
+      "id": "1",
+      "name": "Sơn Tùng M-TP",
+      "genreID": 2,
+      "followers": 5200000,
+      "songs": [],
+      "albums": 8,
+      "verified": true
+    },
+    {
+      "id": "2",
+      "name": "Mỹ Tâm",
+      "genreID": 3,
+      "followers": 4100000,
+      "songs": [],
+      "albums": 15,
+      "verified": true
+    },
+    {
+      "id": "3",
+      "name": "Đen Vâu",
+      "genreID": 2,
+      "followers": 3800000,
+      "songs": [],
+      "albums": 5,
+      "verified": true
+    },
+    {
+      "id": "4",
+      "name": "Hà Anh Tuấn",
+      "genreID": 1,
+      "followers": 2900000,
+      "songs": [],
+      "albums": 12,
+      "verified": true
+    }
+  ],
+  "genre": [
+    {
+      "id": "4",
+      "name": "Pop",
+      "description": "Nhạc pop Việt Nam",
+      "songCount": 1250,
+      "color": "#3B82F6"
+    },
+    {
+      "id": "2",
+      "name": "Ballad",
+      "description": "Nhạc ballad trữ tình",
+      "songCount": 890,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "5",
+      "name": "Rap",
+      "description": "Nhạc rap Việt Nam",
+      "songCount": 650,
+      "color": "#EF4444"
+    },
+    {
+      "id": "1",
+      "name": "Rock",
+      "description": "Nhạc rock và metal",
+      "songCount": 420,
+      "color": "#F59E0B"
+    },
+    {
+      "id": "3",
+      "name": "EDM",
+      "description": "Nhạc điện tử",
+      "songCount": 380,
+      "color": "#10B981"
+    }
+  ],
+  "comment": [
+    {
+      "id": 1,
+      "user": "Nguyễn Văn A",
+      "songTitle": "Nơi này có anh",
+      "content": "Bài hát hay quá! Nghe hoài không chán",
+      "date": "2024-12-07 10:30",
+      "likes": 125,
+      "status": "approved"
+    },
+    {
+      "id": 2,
+      "user": "Trần Thị B",
+      "songTitle": "Lạc trôi",
+      "content": "MV quá đỉnh, xứng đáng top 1",
+      "date": "2024-12-07 09:15",
+      "likes": 89,
+      "status": "approved"
+    },
+    {
+      "id": 3,
+      "user": "Lê Văn C",
+      "songTitle": "Như anh đã thấy em",
+      "content": "Nội dung không phù hợp...",
+      "date": "2024-12-06 15:20",
+      "likes": 3,
+      "status": "flagged",
+      "reports": 12
+    },
+    {
+      "id": 4,
+      "user": "Phạm Thị D",
+      "songTitle": "Anh đang ở đâu đấy anh",
+      "content": "Ballad buồn hay nhất năm",
+      "date": "2024-12-06 14:10",
+      "likes": 45,
+      "status": "approved"
+    },
+    {
+      "id": 5,
+      "user": "Hoàng Văn E",
+      "songTitle": "Em của ngày hôm qua",
+      "content": "Spam content...",
+      "date": "2024-12-05 12:00",
+      "likes": 1,
+      "status": "pending",
+      "reports": 5
+    },
+    {
+      "id": 6,
+      "user": "Võ Thị F",
+      "songTitle": "Chạy ngay đi",
+      "content": "Beat cuốn quá, phải nghe live mới đã",
+      "date": "2024-12-05 10:30",
+      "likes": 67,
+      "status": "approved"
+    }
+  ],
+  "Package": [
+    {
+      "id": "1",
+      "name": "Free",
+      "price": 0,
+      "duration": "Vĩnh viễn",
+      "features": [
+        "Nghe nhạc có quảng cáo",
+        "Chất lượng âm thanh thường",
+        "Giới hạn skip bài"
+      ],
+      "popular": false,
+      "users": 150000
+    },
+    {
+      "id": "2",
+      "name": "Premium",
+      "price": 59000,
+      "duration": "1 tháng",
+      "features": [
+        "Nghe nhạc không quảng cáo",
+        "Chất lượng cao",
+        "Tải về nghe offline",
+        "Skip không giới hạn"
+      ],
+      "popular": true,
+      "users": 85000
+    },
+    {
+      "id": "3",
+      "name": "Premium Family",
+      "price": 89000,
+      "duration": "1 tháng",
+      "features": [
+        "Tất cả tính năng Premium",
+        "Dùng cho 6 tài khoản",
+        "Danh sách phát gia đình"
+      ],
+      "popular": false,
+      "users": 32000
+    },
+    {
+      "id": "4",
+      "name": "Premium Student",
+      "price": 29000,
+      "duration": "1 tháng",
+      "features": [
+        "Tất cả tính năng Premium",
+        "Giảm giá cho sinh viên",
+        "Xác minh tài khoản sinh viên"
+      ],
+      "popular": false,
+      "users": 45000
+    }
+  ],
+  "Ads": [
+    {
+      "id": "1",
+      "title": "Quảng cáo Premium Spotify",
+      "type": "Banner",
+      "position": "Trang chủ",
+      "startDate": "2024-01-01",
+      "endDate": "2024-12-31",
+      "clicks": 12500,
+      "impressions": 450000,
+      "status": "Active",
+      "client": "Spotify Vietnam"
+    },
+    {
+      "id": "2",
+      "title": "Tai nghe Sony WH-1000XM5",
+      "type": "Video",
+      "position": "Giữa bài hát",
+      "startDate": "2024-06-01",
+      "endDate": "2024-12-31",
+      "clicks": 8900,
+      "impressions": 320000,
+      "status": "Active",
+      "client": "Sony Electronics"
+    },
+    {
+      "id": "3",
+      "title": "Sự kiện âm nhạc 2024",
+      "type": "Popup",
+      "position": "Sidebar",
+      "startDate": "2024-05-01",
+      "endDate": "2024-05-31",
+      "clicks": 5200,
+      "impressions": 180000,
+      "status": "Ended",
+      "client": "Live Nation Vietnam"
+    },
+    {
+      "id": "4",
+      "title": "Apple Music - Dùng thử miễn phí",
+      "type": "Banner",
+      "position": "Trang chủ",
+      "startDate": "2024-07-01",
+      "endDate": "2024-09-30",
+      "clicks": 15600,
+      "impressions": 520000,
+      "status": "Active",
+      "client": "Apple Vietnam"
+    }
+  ],
+  "Playlist": [
+    {
+      "id": "1",
+      "name": "Top Việt Nam",
+      "creator": "Admin",
+      "songCount": 50,
+      "followers": 125000,
+      "createdDate": "2024-01-15",
+      "isPublic": true,
+      "description": "Những bài hát hot nhất Việt Nam"
+    },
+    {
+      "id": "2",
+      "name": "Ballad buồn",
+      "creator": "Nguyễn Văn A",
+      "songCount": 30,
+      "followers": 45000,
+      "createdDate": "2024-02-20",
+      "isPublic": false,
+      "description": "Tuyển tập ballad buồn hay nhất"
+    },
+    {
+      "id": "3",
+      "name": "EDM Việt",
+      "creator": "Trần Thị B",
+      "songCount": 25,
+      "followers": 32000,
+      "createdDate": "2024-03-10",
+      "isPublic": true,
+      "description": "Nhạc điện tử Việt Nam"
+    },
+    {
+      "id": "4",
+      "name": "Nhạc thư giãn",
+      "creator": "Admin",
+      "songCount": 40,
+      "followers": 78000,
+      "createdDate": "2024-04-05",
+      "isPublic": true,
+      "description": "Âm nhạc thư giãn, giảm stress"
+    }
+  ]
+}
